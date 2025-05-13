@@ -1,0 +1,1 @@
+Here are instructions for using the administrator panel
