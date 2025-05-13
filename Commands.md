@@ -1,4 +1,4 @@
-Currently, there are only three commands available for the bot. Their use is restricted and each requires the slash (/) prefix to work (i.e. "!setup")
+Currently, there are only three commands available for the bot. Their use is restricted and each requires the slash (/) prefix to work (i.e. "/setup" for setup).
 
 * setup: for use by the Bot Owner (the user account which has the bot on its developer portal). Use this once the bot has been added to your server to set the appropriate channel ids and admin role id. More details on this command can be found in the quick setup guide. Can be used in any text channel on the server.
 * refresh: clears all embeds, recreates them, and posts them again. Using this will clear the inhouse queue, so only use it if one of the embeds becomes unresponsive. This only refreshes the embeds on the server it's used on, which avoids resetting all queues for other servers like restarting the bot would. Can only be used on the assigned chat channel.
