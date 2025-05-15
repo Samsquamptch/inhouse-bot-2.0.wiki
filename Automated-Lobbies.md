@@ -19,4 +19,4 @@ Add the ID of the league to the bot database via the "Dota Options" select menu.
 
 ## Step Three
 
-Return to the Data Manager and choose the option "View Steam Credentials". Add a title, the Server ID of the associated Server, along with the Steam Account's username and password. You can now close the Data Manager. Run the discord_client.py file in src/dota (You will need to use tmux to run this concurrently with the discord bot). You now have automated lobbies for your inhouse bot.
+Return to the Data Manager and choose the option "View Steam Credentials". Add a title, the Server ID of the associated Server, along with the Steam Account's username and password. You can now close the Data Manager. Run the ```discord_client.py``` file in src/dota (You will need to use tmux to run this concurrently with the discord bot). You now have automated lobbies for your inhouse bot.
