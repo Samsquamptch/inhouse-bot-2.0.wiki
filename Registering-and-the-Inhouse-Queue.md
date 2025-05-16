@@ -44,9 +44,14 @@ Once registered and verified, it is possible to join the inhouse queue and play 
 
 ## Joining and Leaving the Queue
 
-Press the "join queue" button to join the queue and the "leave queue" button to leave it. You may not leave a full queue if you are one of the the participants in the match. Additional people in the queue (i.e. anyone who joins the queue after the first 10 players) may leave whenever they wish. When the queue "pops", teams and roles will be automatically assigned and participants will be pinged. If a champion role has been set by inhouse admins and a player with the role joins the queue, a special message will show on the queue embed.
+Press the "join queue" button to join the queue and the "leave queue" button to leave it. Being able to join the queue requires you to meet the following conditions:
+- You are registered and verified
+- You have not been banned from the inhouse
+- You are within the approved MMR range set by inhouse admins
 
-Players in the queue will have their MMR and dotabuff link displayed, along with an estimation on whether their role preferences are core, support, or "balanced". The average MMR of all current queued members is also shown.
+ You may not leave a full queue if you are one of the the participants in the match. Additional people in the queue (i.e. anyone who joins the queue after the first 10 players) may leave whenever they wish. When the queue "pops", teams and roles will be automatically assigned and participants will be pinged.
+
+If a champion role has been set by inhouse admins and a player with the role joins the queue, a special message will show on the queue embed. Players in the queue will have their MMR and dotabuff link displayed, along with an estimation on whether their role preferences are core, support, or "balanced". The average MMR of all current queued members is also shown.
 
 ## Afk Checker
 
