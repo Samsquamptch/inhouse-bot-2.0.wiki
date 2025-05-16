@@ -1,18 +1,14 @@
-# Registering
+# Registration Buttons
 
 Registration will change depending on whether you are a new user, or are already registered through another server using the same bot. The registration button and all other user options can be found on the same channel as the inhouse queue.
 
-## As a New User
+## Registering
 
-In order to register to the inhouse bot, you will need two things:
+If you are not registered on another server, you will need two things:
 - The full link to your Dotabuff profile
 - Your MMR
 
-Press the button labeled "Click to register for inhouse" to register. Enter the required information in the correct field and proceed to be registered. Server inhouse admins will be notified of the update and can then reject or approve your registration.
-
-## As An Existing User
-
-Press the registration button. You will automatically be registered and server inhouse admins will be notified.
+Press the button labeled "Click to register for inhouse" to register. Enter the required information in the correct field and proceed to be registered. Server inhouse admins will be notified of the update and can then reject or approve your registration. If you are already registered on another server, pressing the register button will skip the above step and server inhouse admins will be notified.
 
 ## Role Preferences
 
