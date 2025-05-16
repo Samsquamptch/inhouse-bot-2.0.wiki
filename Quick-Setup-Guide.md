@@ -69,5 +69,5 @@ if you want.
 
 ## Next Steps
 
-- [Using Tmux] - required for Automated Lobbies
+- [Using Tmux](https://github.com/Samsquamptch/inhouse-bot-2.0/wiki/Using-Tmux) - required for Automated Lobbies
 - [Automated Lobbies](https://github.com/Samsquamptch/inhouse-bot-2.0/wiki/Automated-Lobbies)
