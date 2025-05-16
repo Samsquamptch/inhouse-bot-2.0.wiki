@@ -36,4 +36,4 @@ View the top, middle, and bottom of all registered users rankings. Rankings are 
 
 ## Update MMR
 
-Request inhouse admins to update your MMR. Use this if your ingame MMR differs from your inhouse MMR significantly (+-200). You may only request your MMR to updated this way every two weeks.
+Request inhouse admins to update your MMR. Use this if your ingame MMR differs from your inhouse MMR significantly (+-200). Only works if you are registered to the bot. You may only request your MMR to updated this way every two weeks.
