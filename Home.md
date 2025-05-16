@@ -14,5 +14,5 @@ Welcome to the inhouse-bot-2.0 Wiki. Please refer below to articles relevant to 
 - [Bot Commands](https://github.com/Samsquamptch/inhouse-bot-2.0/wiki/Commands)
 
 ## Using the Bot
-- [Registering To the Bot](https://github.com/Samsquamptch/inhouse-bot-2.0/wiki/Registering-and-the-Inhouse-Queue)
+- [Registering To the Bot](https://github.com/Samsquamptch/inhouse-bot-2.0/wiki/Registering-and-User-Menus)
 - [The Inhouse Queue](https://github.com/Samsquamptch/inhouse-bot-2.0/wiki/Using-the-Inhouse-Queue)
