@@ -16,7 +16,7 @@ Once you have registered, it is now possible to update your role preferences. Wh
 
 ## Viewing Your Details
 
-At any time it is possible to view your user details with the "View your details" button. This will show your Dotabuff Id (with a hyperlink to the page), your MMR and associated rank, role preferences, and win-loss rate. You will always be able to view your own win-loss rate, regardless of whether you are able to see the win-loss rate of other users (the ability to see this is determined by server admins).
+At any time it is possible to view your user details with the "View your details" button. This will show your Dotabuff Id (with a hyperlink to the page), your MMR and associated rank, role preferences, and win-loss rate. You will always be able to view your own win-loss rate, regardless of whether you are able to see the win-loss rate of other users (the ability to see this is determined by server admins). Wins and losses are only recorded if automated lobbies are configured.
 
 # User Select Menu
 
