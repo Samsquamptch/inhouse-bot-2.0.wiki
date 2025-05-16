@@ -10,6 +10,7 @@ Welcome to the inhouse-bot-2.0 Wiki. Please refer below to articles relevant to 
 ## Inhouse Admins
 
 - [The Admin Panel](https://github.com/Samsquamptch/inhouse-bot-2.0/wiki/Using-the-Administrator-Panel/)
+- [Admin Menus](https://github.com/Samsquamptch/inhouse-bot-2.0/wiki/Administrator-Menus)
 - [Bot Commands](https://github.com/Samsquamptch/inhouse-bot-2.0/wiki/Commands)
 
 ## Using the Bot
