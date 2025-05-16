@@ -1,1 +1,0 @@
-Here are instructions on how to register and join the inhouse queue.
